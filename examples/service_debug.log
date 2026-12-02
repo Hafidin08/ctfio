@@ -1,0 +1,4 @@
+2026-11-18 09:14:02 INFO  auth-service: session initialized user=analyst
+2026-11-18 09:14:05 DEBUG auth-service: token=ZmxhZ3t0ZXN0X2RlY29kZX0=
+2026-11-18 09:14:09 DEBUG config-loader: tag=637466696f5f6865785f6f6b
+2026-11-18 09:14:12 WARN  audit-trail: leaked_artifact=flag{plain_text_flag}

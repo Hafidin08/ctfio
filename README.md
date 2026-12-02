@@ -98,10 +98,10 @@ The automated test suite uses `pytest` and generates isolated temporary artifact
 ## Project Structure
 
 - `pyproject.toml`: package metadata, dependencies, and entry point `ctfio = "ctfio.cli:main"`.
-- `src/ctfio/cli.py`: Click CLI commands and global `--json` option.
-- `src/ctfio/output.py`: ANSI log-style terminal output formatter.
-- `src/ctfio/utils.py`: file type detection, SHA256 hashing, Shannon entropy, flag matching, and JSON export.
-- `src/ctfio/commands/`: modular implementations for `scan`, `strings`, `extract`, and `pcap`.
+- `ctfio/cli.py`: Click CLI commands and global `--json` option.
+- `ctfio/output.py`: ANSI log-style terminal output formatter.
+- `ctfio/utils.py`: file type detection, SHA256 hashing, Shannon entropy, flag matching, and JSON export.
+- `ctfio/commands/`: modular implementations for `scan`, `strings`, `extract`, and `pcap`.
 - `examples/`: realistic sample artifacts (`evidence.jpg`, `service_debug.log`, `capture.pcap`) for quick hands-on testing.
 - `tests/`: automated `pytest` unit and integration tests.
 
